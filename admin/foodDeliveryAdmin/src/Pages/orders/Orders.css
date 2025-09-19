@@ -1,0 +1,75 @@
+.order-item{
+    display: grid;
+    grid-template-columns: 0.5fr 1fr 1fr 1fr 1fr;
+    border: 1px solid gainsboro;
+    gap: 20px;
+    padding: 5px;
+    align-items: center;
+    margin: 20px;
+}
+.order-list{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    align-items: center;
+    
+}
+.order-item-food{
+    gap: 2px;
+    display: flex;
+    align-items: center;
+    font-weight: 600;
+    font-size: small;
+    
+}
+.order-item-name{
+    color: orange;
+    font-size: 15px;
+    font-weight: 500;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+.order-item-address{
+    padding: 2px;
+    font-family: cursive;
+    font-size: small;
+    font-weight: 600;
+    color: rgb(133, 132, 132);
+    margin-bottom: 10px;
+}
+.order-item-phone{
+    font-weight: 500;
+    color: darkgrey;
+}
+.order img{
+    height: 40px;
+}
+
+.order-amount{
+    color: orangered;
+    font-weight: 600;
+}
+.order-length{
+    color: black;
+    font-weight: 500;
+    font-size: 15px;
+}
+.order-item select{
+    background-color: #ffe8e4;
+    border: 1px solid orangered;
+    width: max(10vh,120px);
+    padding: 10px;
+    outline: none;
+}
+@media (max-width:1000px){
+    .order-item{
+        grid-template-columns: 1fr 2fr 2fr;
+        font-size: 12px;
+        padding: 10px;
+        gap: 10px;
+    }
+    .order-item select{
+        font-size: 14px;
+        padding: 10px;
+    }
+}

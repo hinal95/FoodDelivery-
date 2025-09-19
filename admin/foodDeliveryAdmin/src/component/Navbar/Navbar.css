@@ -1,0 +1,19 @@
+
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 4%;
+    
+}
+.nav .logo{
+    width: max(10%, 120px);
+}
+
+.admin{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid black;
+}
